@@ -1,0 +1,24 @@
+# Maven
+target/
+
+# Reports
+test-output/
+
+# Logs
+logs/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

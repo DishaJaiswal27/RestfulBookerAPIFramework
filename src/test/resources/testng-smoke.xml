@@ -1,0 +1,29 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Smoke Suite">
+
+    <listeners>
+
+        <listener class-name="com.restfulbooker.listeners.ExtentListener"/>
+
+        <listener class-name="com.restfulbooker.retry.RetryListener"/>
+
+    </listeners>
+
+    <test name="Smoke Tests">
+
+        <classes>
+
+            <class name="com.restfulbooker.tests.AuthTest"/>
+
+            <class name="com.restfulbooker.tests.CreateBookingTest"/>
+
+            <class name="com.restfulbooker.tests.GetBookingTest"/>
+
+            <class name="com.restfulbooker.tests.End2EndTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
