@@ -40,27 +40,35 @@ A production-style REST API Automation Framework built using Java, Rest Assured,
 - End-to-End API Validation
 
 ---
-
 ## Project Structure
 
+```text
 src
-├── main
 └── test
-    ├── assertions
-    ├── base
-    ├── config
-    ├── dataprovider
-    ├── endpoints
-    ├── exceptions
-    ├── listeners
-    ├── pojo
-    ├── reporting
-    ├── retry
-    ├── services
-    ├── specifications
-    ├── testdata
-    ├── tests
-    └── utils
+    ├── java
+    │   ├── assertions
+    │   ├── base
+    │   ├── config
+    │   ├── dataprovider
+    │   ├── endpoints
+    │   ├── exceptions
+    │   ├── listeners
+    │   ├── pojo
+    │   ├── reporting
+    │   ├── retry
+    │   ├── services
+    │   ├── specifications
+    │   ├── testdata
+    │   ├── tests
+    │   └── utils
+    │
+    └── resources
+        ├── config
+        ├── schemas
+        ├── testdata
+        ├── log4j2.xml
+        └── testng.xml
+```
 
 ---
 
