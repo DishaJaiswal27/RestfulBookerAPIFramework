@@ -40,6 +40,18 @@ A production-style REST API Automation Framework built using Java, Rest Assured,
 - End-to-End API Validation
 
 ---
+## Framework Architecture
+
+![Architecture](images/architecture.png)
+
+---
+
+## Extent Report
+
+![Extent Report](images/extent-report.png)
+
+---
+
 ## Project Structure
 
 ```text
